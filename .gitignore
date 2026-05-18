@@ -1,0 +1,4 @@
+php/vendor/
+php/.phpunit.result.cache
+php/facture.txt
+.vs/
